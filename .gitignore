@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Local editor / tooling config
+.claude/
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp

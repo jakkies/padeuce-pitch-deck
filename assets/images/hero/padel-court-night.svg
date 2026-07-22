@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Floodlit padel court at night">
+  <title>Floodlit padel court at night</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#03080c"/>
+      <stop offset="55%" stop-color="#061420"/>
+      <stop offset="100%" stop-color="#082230"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14556f"/>
+      <stop offset="45%" stop-color="#0f4258"/>
+      <stop offset="100%" stop-color="#072634"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#eafff2" stop-opacity=".95"/>
+      <stop offset="35%" stop-color="#bff4ff" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#bff4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff8ff" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#dff8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fd8ff" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#7fd8ff" stop-opacity=".04"/>
+    </linearGradient>
+    <radialGradient id="courtSheen" cx="50%" cy="15%" r="75%">
+      <stop offset="0%" stop-color="#9ff4ff" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#9ff4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020704" stop-opacity=".42"/>
+      <stop offset="48%" stop-color="#020704" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#020704" stop-opacity=".72"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="softer" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- Distant clubhouse silhouettes -->
+  <g fill="#040f16">
+    <rect x="0" y="300" width="230" height="140"/>
+    <rect x="250" y="330" width="150" height="110"/>
+    <rect x="1180" y="285" width="200" height="155"/>
+    <rect x="1400" y="325" width="200" height="115"/>
+  </g>
+  <g fill="#0d2a1c" opacity=".85">
+    <rect x="40" y="330" width="14" height="10"/><rect x="76" y="330" width="14" height="10"/>
+    <rect x="1230" y="315" width="14" height="10"/><rect x="1290" y="345" width="14" height="10"/>
+    <rect x="1450" y="355" width="14" height="10"/>
+  </g>
+
+  <!-- Floodlight masts -->
+  <g stroke="#0a1b22" stroke-width="7" fill="none">
+    <path d="M215 440V120M1385 440V120"/>
+  </g>
+  <g fill="#0f2530">
+    <rect x="150" y="96" width="130" height="26" rx="6"/>
+    <rect x="1320" y="96" width="130" height="26" rx="6"/>
+  </g>
+  <!-- Light beams -->
+  <path d="M215 118 L470 620 L-40 620 Z" fill="url(#beam)" opacity=".55"/>
+  <path d="M1385 118 L1640 620 L1130 620 Z" fill="url(#beam)" opacity=".55"/>
+  <!-- Lamp glows -->
+  <circle cx="215" cy="112" r="150" fill="url(#lampGlow)"/>
+  <circle cx="1385" cy="112" r="150" fill="url(#lampGlow)"/>
+  <circle cx="215" cy="112" r="16" fill="#f2ffff" filter="url(#softer)"/>
+  <circle cx="1385" cy="112" r="16" fill="#f2ffff" filter="url(#softer)"/>
+
+  <!-- Court floor (perspective trapezoid) -->
+  <path d="M300 440 L1300 440 L1720 900 L-120 900 Z" fill="url(#floor)"/>
+  <path d="M300 440 L1300 440 L1720 900 L-120 900 Z" fill="url(#courtSheen)"/>
+
+  <!-- Court line markings -->
+  <g stroke="#e9fbff" fill="none" opacity=".8" stroke-width="3">
+    <!-- outer boundary -->
+    <path d="M352 452 L1248 452 L1610 880 L-10 880 Z"/>
+    <!-- service lines -->
+    <path d="M420 560 L1180 560"/>
+    <path d="M330 780 L1270 780" opacity=".5"/>
+    <!-- centre service line -->
+    <path d="M800 560 L800 880"/>
+  </g>
+
+  <!-- Net -->
+  <g>
+    <path d="M395 505 L1205 505 L1215 585 L385 585 Z" fill="#0a2230" opacity=".55"/>
+    <g stroke="#9fe8ff" stroke-width="1" opacity=".28">
+      <path d="M395 505 L385 585M475 505 L468 585M555 505 L551 585M635 505 L634 585M715 505 L716 585M800 505 L800 585M885 505 L884 585M965 505 L966 585M1045 505 L1049 585M1125 505 L1132 585M1205 505 L1215 585"/>
+      <path d="M393 525 L1207 525M390 550 L1210 550M387 572 L1213 572"/>
+    </g>
+    <path d="M395 503 L1205 503" stroke="#eafcff" stroke-width="4" opacity=".8"/>
+    <path d="M395 505 L395 590M1205 505 L1215 590" stroke="#cfeeff" stroke-width="4" opacity=".55"/>
+  </g>
+
+  <!-- Glass back walls + posts -->
+  <g>
+    <path d="M300 440 L300 200 L1300 200 L1300 440 Z" fill="url(#glass)" opacity=".55"/>
+    <g stroke="#8fdcff" stroke-width="2" opacity=".3" fill="none">
+      <path d="M300 200 L1300 200M300 440 L1300 440"/>
+      <path d="M300 200 L300 440M550 200 L550 440M800 200 L800 440M1050 200 L1050 440M1300 200 L1300 440"/>
+    </g>
+    <!-- fence mesh wings -->
+    <g stroke="#7fd0e8" stroke-width="1.2" opacity=".22" fill="none">
+      <path d="M0 250 L300 200M0 300 L300 250M0 350 L300 300M0 400 L300 350M0 450 L300 400"/>
+      <path d="M1600 250 L1300 200M1600 300 L1300 250M1600 350 L1300 300M1600 400 L1300 350M1600 450 L1300 400"/>
+      <path d="M60 232 L60 452M140 216 L140 448M220 200 L220 444"/>
+      <path d="M1540 232 L1540 452M1460 216 L1460 448M1380 200 L1380 444"/>
+    </g>
+  </g>
+
+  <!-- Reflected light pools on the court -->
+  <ellipse cx="470" cy="720" rx="300" ry="90" fill="#a8ecff" opacity=".07" filter="url(#soft)"/>
+  <ellipse cx="1130" cy="720" rx="300" ry="90" fill="#a8ecff" opacity=".07" filter="url(#soft)"/>
+  <ellipse cx="800" cy="620" rx="420" ry="70" fill="#dfff00" opacity=".035" filter="url(#soft)"/>
+
+  <!-- Green brand tint -->
+  <rect width="1600" height="900" fill="#0a2a12" opacity=".14" style="mix-blend-mode:multiply"/>
+  <!-- Vignette for text legibility -->
+  <rect width="1600" height="900" fill="url(#vignette)"/>
+</svg>

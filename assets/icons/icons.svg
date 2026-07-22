@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Padeuce icon sprite.
+  All icons share a 24x24 viewBox, 1.5 stroke width, round caps/joins and use
+  `currentColor` so they inherit the surrounding text colour.
+  Usage: <svg class="icon"><use href="assets/icons/icons.svg#icon-trophy"></use></svg>
+-->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+    <style>
+      symbol { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Scoreboard -->
+  <symbol id="icon-scoreboard" viewBox="0 0 24 24">
+    <rect x="2.5" y="4" width="19" height="12" rx="2"/>
+    <path d="M12 4v12M6 8v4M18 8v4M8 20h8M12 16v4"/>
+  </symbol>
+
+  <!-- Player -->
+  <symbol id="icon-player" viewBox="0 0 24 24">
+    <circle cx="12" cy="7.5" r="3.5"/>
+    <path d="M4.5 20a7.5 7.5 0 0 1 15 0"/>
+  </symbol>
+
+  <!-- Club -->
+  <symbol id="icon-club" viewBox="0 0 24 24">
+    <path d="M3 20h18M4.5 20V9.5L12 4l7.5 5.5V20"/>
+    <path d="M9.5 20v-5h5v5"/>
+  </symbol>
+
+  <!-- Tournament / bracket -->
+  <symbol id="icon-tournament" viewBox="0 0 24 24">
+    <path d="M3 5h5v5H3zM3 14h5v5H3zM16 9.5h5v5h-5z"/>
+    <path d="M8 7.5h3v9H8M11 12h5"/>
+  </symbol>
+
+  <!-- Coach / whistle -->
+  <symbol id="icon-coach" viewBox="0 0 24 24">
+    <path d="M14 6h7M14 9.5h4"/>
+    <circle cx="7.5" cy="14.5" r="5"/>
+    <path d="M12 12.5h9v-3h-9"/>
+  </symbol>
+
+  <!-- Federation / shield -->
+  <symbol id="icon-federation" viewBox="0 0 24 24">
+    <path d="M12 3.5 4.5 6.5v5.4c0 4.3 3.1 7.6 7.5 8.6 4.4-1 7.5-4.3 7.5-8.6V6.5Z"/>
+    <path d="m9 12 2.2 2.2L15.5 10"/>
+  </symbol>
+
+  <!-- Sponsor / megaphone -->
+  <symbol id="icon-sponsor" viewBox="0 0 24 24">
+    <path d="M3.5 10v4a1.5 1.5 0 0 0 1.5 1.5h2L14 20V4L7 8.5H5A1.5 1.5 0 0 0 3.5 10Z"/>
+    <path d="M18 9.5a3.5 3.5 0 0 1 0 5"/>
+  </symbol>
+
+  <!-- Trophy -->
+  <symbol id="icon-trophy" viewBox="0 0 24 24">
+    <path d="M7 4h10v5a5 5 0 0 1-10 0Z"/>
+    <path d="M7 5.5H4.5V8a3 3 0 0 0 3 3M17 5.5h2.5V8a3 3 0 0 1-3 3M12 14v3.5M8.5 20.5h7l-.8-3h-5.4Z"/>
+  </symbol>
+
+  <!-- Chart -->
+  <symbol id="icon-chart" viewBox="0 0 24 24">
+    <path d="M4 20V4M4 20h16"/>
+    <path d="M8 16.5v-4M12 16.5v-8M16 16.5v-5.5M20 16.5V6.5"/>
+  </symbol>
+
+  <!-- Ranking / podium -->
+  <symbol id="icon-ranking" viewBox="0 0 24 24">
+    <path d="M3 20h18"/>
+    <path d="M4 20v-5h5v5M9.5 20V8h5v12M15 20v-7.5h5V20"/>
+  </symbol>
+
+  <!-- Smartphone -->
+  <symbol id="icon-phone" viewBox="0 0 24 24">
+    <rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/>
+    <path d="M10.5 5.5h3M11 18.5h2"/>
+  </symbol>
+
+  <!-- Calendar -->
+  <symbol id="icon-calendar" viewBox="0 0 24 24">
+    <rect x="3.5" y="5" width="17" height="15.5" rx="2"/>
+    <path d="M3.5 9.5h17M8 3v4M16 3v4M7.5 13h3M7.5 16.5h6"/>
+  </symbol>
+
+  <!-- Court -->
+  <symbol id="icon-court" viewBox="0 0 24 24">
+    <rect x="2.5" y="5" width="19" height="14" rx="1.5"/>
+    <path d="M12 5v14M2.5 12h4M17.5 12h4M6.5 8v8M17.5 8v8"/>
+  </symbol>
+
+  <!-- Network -->
+  <symbol id="icon-network" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="2.5"/>
+    <circle cx="5" cy="5.5" r="2"/>
+    <circle cx="19" cy="5.5" r="2"/>
+    <circle cx="5" cy="18.5" r="2"/>
+    <circle cx="19" cy="18.5" r="2"/>
+    <path d="m6.5 7 3.7 3.4M17.5 7l-3.7 3.4M6.5 17l3.7-3.4M17.5 17l-3.7-3.4"/>
+  </symbol>
+
+  <!-- Revenue -->
+  <symbol id="icon-revenue" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <path d="M14.5 9c-.6-.9-1.6-1.3-2.7-1.3-1.4 0-2.4.8-2.4 1.9 0 2.7 5.4 1.4 5.4 4.2 0 1.2-1.1 2.1-2.6 2.1-1.3 0-2.3-.5-2.9-1.4M12 6v12"/>
+  </symbol>
+
+  <!-- Globe -->
+  <symbol id="icon-globe" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <path d="M3.5 12h17M12 3.5c2.2 2.4 3.3 5.4 3.3 8.5S14.2 18.1 12 20.5c-2.2-2.4-3.3-5.4-3.3-8.5S9.8 5.9 12 3.5Z"/>
+  </symbol>
+
+  <!-- Arrow right -->
+  <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6"/>
+  </symbol>
+
+  <!-- Menu -->
+  <symbol id="icon-menu" viewBox="0 0 24 24">
+    <path d="M4 7h16M4 12h16M4 17h16"/>
+  </symbol>
+
+  <!-- Close -->
+  <symbol id="icon-close" viewBox="0 0 24 24">
+    <path d="m6 6 12 12M18 6 6 18"/>
+  </symbol>
+
+  <!-- Check -->
+  <symbol id="icon-check" viewBox="0 0 24 24">
+    <path d="m4.5 12.5 5 5 10-11"/>
+  </symbol>
+
+  <!-- Minus (negative comparison state) -->
+  <symbol id="icon-minus" viewBox="0 0 24 24">
+    <path d="M6 12h12"/>
+  </symbol>
+
+  <!-- Play -->
+  <symbol id="icon-play" viewBox="0 0 24 24">
+    <path d="M8 5.5 18.5 12 8 18.5Z"/>
+  </symbol>
+
+  <!-- Search -->
+  <symbol id="icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="6.5"/>
+    <path d="m16 16 4 4"/>
+  </symbol>
+
+  <!-- Bolt / live -->
+  <symbol id="icon-bolt" viewBox="0 0 24 24">
+    <path d="M13 3 5.5 13.5H12l-1 7.5 7.5-10.5H12Z"/>
+  </symbol>
+
+  <!-- Layers / modular -->
+  <symbol id="icon-layers" viewBox="0 0 24 24">
+    <path d="m12 3 8.5 4.5L12 12 3.5 7.5Z"/>
+    <path d="m3.5 12 8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5"/>
+  </symbol>
+
+  <!-- Bell / notification -->
+  <symbol id="icon-bell" viewBox="0 0 24 24">
+    <path d="M18 9a6 6 0 0 0-12 0c0 5-2 6.5-2 6.5h16S18 14 18 9Z"/>
+    <path d="M10.3 19a2 2 0 0 0 3.4 0"/>
+  </symbol>
+
+  <!-- Sync / refresh -->
+  <symbol id="icon-sync" viewBox="0 0 24 24">
+    <path d="M20 12a8 8 0 0 1-13.7 5.6M4 12a8 8 0 0 1 13.7-5.6"/>
+    <path d="M17.5 2.5v4h-4M6.5 21.5v-4h4"/>
+  </symbol>
+
+  <!-- Users / community -->
+  <symbol id="icon-users" viewBox="0 0 24 24">
+    <circle cx="9" cy="8" r="3.2"/>
+    <path d="M3 19a6 6 0 0 1 12 0"/>
+    <path d="M16 5.4a3.2 3.2 0 0 1 0 5.2M17.5 14.2A6 6 0 0 1 21 19"/>
+  </symbol>
+
+  <!-- Star / rewards -->
+  <symbol id="icon-star" viewBox="0 0 24 24">
+    <path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9-5.3-2.9-5.3 2.9 1.1-5.9L3.5 9.7l5.9-.8Z"/>
+  </symbol>
+
+  <!-- History / clock -->
+  <symbol id="icon-history" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <path d="M12 7v5.2l3.3 2"/>
+  </symbol>
+
+  <!-- ID / identity -->
+  <symbol id="icon-id" viewBox="0 0 24 24">
+    <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+    <circle cx="8.5" cy="11" r="2.2"/>
+    <path d="M5 16.3a3.8 3.8 0 0 1 7 0M14.5 10h4M14.5 13.5h4"/>
+  </symbol>
+
+  <!-- Plug / integrations -->
+  <symbol id="icon-plug" viewBox="0 0 24 24">
+    <path d="M9 3v5M15 3v5"/>
+    <path d="M6.5 8h11v3.5a5.5 5.5 0 0 1-11 0Z"/>
+    <path d="M12 17v4"/>
+  </symbol>
+
+  <!-- Card / membership -->
+  <symbol id="icon-card" viewBox="0 0 24 24">
+    <rect x="2.5" y="5" width="19" height="14" rx="2"/>
+    <path d="M2.5 9.5h19M6 15h4"/>
+  </symbol>
+</svg>

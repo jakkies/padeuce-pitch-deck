@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Padeuce">
+  <title>Padeuce</title>
+  <rect width="32" height="32" rx="9" fill="#dfff00"/>
+  <path d="M10 24V8h6.6a5.2 5.2 0 0 1 0 10.4H13.4" fill="none" stroke="#02170a" stroke-width="3.2" stroke-linecap="square"/>
+  <circle cx="22.5" cy="22.5" r="2.6" fill="#02170a"/>
+</svg>

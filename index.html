@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Padeuce | The Digital Operating System for Padel</title>
+  <meta name="description" content="Padeuce connects live scoring, player identities, clubs, tournaments, competitions, commercial opportunities and real-time data in one purpose-built platform for padel.">
+  <meta name="theme-color" content="#030a05">
+  <link rel="canonical" href="https://www.padeuce.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Padeuce">
+  <meta property="og:title" content="Padeuce | The Digital Operating System for Padel">
+  <meta property="og:description" content="One connected platform for live scoring, players, clubs, tournaments and commercial growth in padel.">
+  <meta property="og:url" content="https://www.padeuce.com/">
+  <meta property="og:image" content="assets/images/hero/padel-court-night.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Padeuce | The Digital Operating System for Padel">
+  <meta name="twitter:description" content="One connected platform for live scoring, players, clubs, tournaments and commercial growth in padel.">
+  <meta name="twitter:image" content="assets/images/hero/padel-court-night.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Styles are split by concern; load order matters -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================================================================
+       SITE HEADER — floating translucent pill
+       Edit navigation labels and targets in the list below.
+       ====================================================================== -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="logo" href="#home">
+        <img class="logo__mark" src="assets/images/logos/padeuce-mark.svg" alt="" width="32" height="32">
+        <span class="logo__word">Padeuce</span>
+      </a>
+
+      <!-- The section drawer is the only navigation control in the header -->
+      <button class="deck-toggle" type="button"
+              aria-expanded="false" aria-controls="deck-drawer-panel" data-deck-drawer-toggle>
+        <span class="visually-hidden">Show section panel</span>
+        <svg class="icon deck-toggle__icon--open" aria-hidden="true"><use href="assets/icons/icons.svg#icon-layers"></use></svg>
+        <svg class="icon deck-toggle__icon--close" aria-hidden="true"><use href="assets/icons/icons.svg#icon-close"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       SECTION DRAWER
+       Toggleable sticky side panel that overlays the content. Shares its
+       stops with the horizontal strip below the hero — keep the two lists in
+       sync when adding a section.
+       ====================================================================== -->
+  <div class="deck-drawer" data-deck-drawer>
+    <nav class="deck-drawer__panel" id="deck-drawer-panel" aria-label="Section quick links">
+      <div class="deck-drawer__head">
+        <span class="deck-drawer__title">Sections</span>
+        <span class="deck-drawer__count" data-deck-count>01 / 14</span>
+      </div>
+
+      <div class="deck-drawer__progress" aria-hidden="true"><span></span></div>
+
+      <ol class="deck-drawer__list">
+        <li><a class="deck-drawer__link" href="#home"><span class="deck-drawer__index">01</span>Home</a></li>
+        <li><a class="deck-drawer__link" href="#problem"><span class="deck-drawer__index">02</span>Problem</a></li>
+        <li><a class="deck-drawer__link" href="#opportunity"><span class="deck-drawer__index">03</span>Opportunity</a></li>
+        <li><a class="deck-drawer__link" href="#platform"><span class="deck-drawer__index">04</span>Platform</a></li>
+        <li><a class="deck-drawer__link" href="#players"><span class="deck-drawer__index">05</span>Players</a></li>
+        <li><a class="deck-drawer__link" href="#profile"><span class="deck-drawer__index">06</span>Profile</a></li>
+        <li><a class="deck-drawer__link" href="#tournaments"><span class="deck-drawer__index">07</span>Tournaments</a></li>
+        <li><a class="deck-drawer__link" href="#live"><span class="deck-drawer__index">08</span>Live</a></li>
+        <li><a class="deck-drawer__link" href="#ecosystem"><span class="deck-drawer__index">09</span>Operating system</a></li>
+        <li><a class="deck-drawer__link" href="#network"><span class="deck-drawer__index">10</span>Network</a></li>
+        <li><a class="deck-drawer__link" href="#why"><span class="deck-drawer__index">11</span>Why Padeuce</a></li>
+        <li><a class="deck-drawer__link" href="#commercial"><span class="deck-drawer__index">12</span>Commercial</a></li>
+        <li><a class="deck-drawer__link" href="#scale"><span class="deck-drawer__index">13</span>Scale</a></li>
+        <li><a class="deck-drawer__link" href="#contact"><span class="deck-drawer__index">14</span>Join</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- ====================================================================
+         1. HERO
+         Replace the court photograph by swapping the file below — the
+         overlay treatment is applied in CSS, not baked into the image.
+         ==================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero__media">
+        <img src="assets/images/hero/padel-court-night.jpg"
+             alt="A blue padel court at night, lit by a floodlight above the perimeter fence"
+             width="1535" height="1024" fetchpriority="high">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container container--wide">
+        <div class="hero__inner">
+
+          <div class="hero__content">
+            <p class="eyebrow"><span class="eyebrow__index">01</span> The digital operating system for padel</p>
+
+            <h1 class="hero__title">
+              Make every<br>
+              <span class="text-accent">point count.</span>
+            </h1>
+
+            <p class="hero__lede">
+              Padeuce connects every part of the padel experience — from live scoring
+              and player profiles to tournaments, club operations and commercial
+              opportunities.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#platform">
+                Explore the platform
+                <svg class="icon icon--sm" aria-hidden="true"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg>
+              </a>
+              <a class="btn btn--ghost" href="#problem">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="assets/icons/icons.svg#icon-play"></use></svg>
+                See how it works
+              </a>
+            </div>
+
+            <!-- Hero statistics — values are plain text, safe to edit -->
+            <ul class="hero__stats stat-row">
+              <li class="stat">
+                <span class="stat__value">120K+</span>
+                <span class="stat__label">Matches scored</span>
+              </li>
+              <li class="stat">
+                <span class="stat__value">25K</span>
+                <span class="stat__label">Active players</span>
+              </li>
+              <li class="stat">
+                <span class="stat__value">900+</span>
+                <span class="stat__label">Clubs onboard</span>
+              </li>
+              <li class="stat">
+                <span class="stat__value">24</span>
+                <span class="stat__label">Markets</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Hero handset — supplied vector composition -->
+          <div class="hero__device device-wrap">
+            <div class="device-glow" aria-hidden="true"></div>
+
+            <img class="device-art"
+                 src="assets/images/devices/Hero-Device.svg"
+                 alt="The Padeuce app during a live semi-final on Center Court: Alex and Marco lead Leo and David 5–4, 40–15 in set one, with match stats for points won, break points and win predictor, plus a 68% win rate and 1,284 live viewers"
+                 width="592" height="981" fetchpriority="high">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION NAV — deck pager
+         Sticky sub-navigation that steps through the page like a slide deck.
+         Each chip's index matches the eyebrow number of the section it targets,
+         so keep the two in sync when adding a section. Add a stop by copying
+         one <li> and pointing href at that section's id.
+         ==================================================================== -->
+    <nav class="section-nav" aria-label="Sections" data-section-nav>
+      <div class="container container--wide">
+        <div class="section-nav__inner">
+
+          <button class="section-nav__step" type="button" data-deck-prev>
+            <span class="visually-hidden">Previous section</span>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg>
+          </button>
+
+          <div class="section-nav__viewport" data-deck-track>
+            <ul class="section-nav__list">
+              <li><a class="section-nav__chip" href="#home"><span class="section-nav__index">01</span><span class="section-nav__label">Home</span></a></li>
+              <li><a class="section-nav__chip" href="#problem"><span class="section-nav__index">02</span><span class="section-nav__label">Problem</span></a></li>
+              <li><a class="section-nav__chip" href="#opportunity"><span class="section-nav__index">03</span><span class="section-nav__label">Opportunity</span></a></li>
+              <li><a class="section-nav__chip" href="#platform"><span class="section-nav__index">04</span><span class="section-nav__label">Platform</span></a></li>
+              <li><a class="section-nav__chip" href="#players"><span class="section-nav__index">05</span><span class="section-nav__label">Players</span></a></li>
+              <li><a class="section-nav__chip" href="#profile"><span class="section-nav__index">06</span><span class="section-nav__label">Profile</span></a></li>
+              <li><a class="section-nav__chip" href="#tournaments"><span class="section-nav__index">07</span><span class="section-nav__label">Tournaments</span></a></li>
+              <li><a class="section-nav__chip" href="#live"><span class="section-nav__index">08</span><span class="section-nav__label">Live</span></a></li>
+              <li><a class="section-nav__chip" href="#ecosystem"><span class="section-nav__index">09</span><span class="section-nav__label">Operating system</span></a></li>
+              <li><a class="section-nav__chip" href="#network"><span class="section-nav__index">10</span><span class="section-nav__label">Network</span></a></li>
+              <li><a class="section-nav__chip" href="#why"><span class="section-nav__index">11</span><span class="section-nav__label">Why Padeuce</span></a></li>
+              <li><a class="section-nav__chip" href="#commercial"><span class="section-nav__index">12</span><span class="section-nav__label">Commercial</span></a></li>
+              <li><a class="section-nav__chip" href="#scale"><span class="section-nav__index">13</span><span class="section-nav__label">Scale</span></a></li>
+              <li><a class="section-nav__chip" href="#contact"><span class="section-nav__index">14</span><span class="section-nav__label">Join</span></a></li>
+            </ul>
+          </div>
+
+          <button class="section-nav__step section-nav__step--next" type="button" data-deck-next>
+            <span class="visually-hidden">Next section</span>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg>
+          </button>
+
+        </div>
+
+        <div class="section-nav__progress" aria-hidden="true"><span></span></div>
+      </div>
+    </nav>
+
+    <!-- ====================================================================
+         3. THE PROBLEM
+         ==================================================================== -->
+    <section class="section section--alt" id="problem">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">02</span> The problem</p>
+          <h2 class="section-heading">
+            Everyone has the<br>
+            same problem: <span class="text-accent">different systems.</span>
+          </h2>
+          <p class="lede">
+            Padel runs on spreadsheets, group chats and half a dozen disconnected
+            apps. Every stakeholder solves the same problem in isolation — and
+            nobody keeps the data.
+          </p>
+        </div>
+
+        <!-- Problem cards — copy one <li> to add another -->
+        <ul class="grid grid--3" data-reveal>
+          <li class="card">
+            <span class="icon-chip"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-player"></use></svg></span>
+            <span class="card__label">Players</span>
+            <h3 class="card__title">Lost scores</h3>
+            <p class="card__text">Results live on paper and in group chats. Nothing follows a player from one club to the next.</p>
+          </li>
+          <li class="card">
+            <span class="icon-chip"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-club"></use></svg></span>
+            <span class="card__label">Clubs</span>
+            <h3 class="card__title">Manual admin</h3>
+            <p class="card__text">Bookings, leagues and membership run across tools that were never designed to talk to each other.</p>
+          </li>
+          <li class="card">
+            <span class="icon-chip"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-coach"></use></svg></span>
+            <span class="card__label">Coaches</span>
+            <h3 class="card__title">Disconnected communities</h3>
+            <p class="card__text">Squads, sessions and progress are tracked by hand, with no shared record of player development.</p>
+          </li>
+          <li class="card">
+            <span class="icon-chip"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-tournament"></use></svg></span>
+            <span class="card__label">Organisers</span>
+            <h3 class="card__title">No player insight</h3>
+            <p class="card__text">Draws are built blind. Seeding, entries and results all depend on manual reconciliation.</p>
+          </li>
+          <li class="card">
+            <span class="icon-chip"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-federation"></use></svg></span>
+            <span class="card__label">Federations</span>
+            <h3 class="card__title">No measurable outcomes</h3>
+            <p class="card__text">Participation, growth and competitive pathways cannot be reported on with any confidence.</p>
+          </li>
+          <li class="card">
+            <span class="icon-chip"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-sponsor"></use></svg></span>
+            <span class="card__label">Sponsors</span>
+            <h3 class="card__title">Fragmented competitions</h3>
+            <p class="card__text">Audiences are scattered across venues and formats, so activation is impossible to measure.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. THE OPPORTUNITY
+         ==================================================================== -->
+    <section class="section" id="opportunity">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">03</span> The opportunity</p>
+          <h2 class="section-heading">
+            Padel is growing faster than ever.<br>
+            <span class="text-accent">Its technology isn't.</span>
+          </h2>
+          <p class="lede">
+            The fastest-growing racket sport in the world still runs on tooling
+            borrowed from other sports. That gap is the opportunity.
+          </p>
+        </div>
+
+        <div class="compare-panels" data-reveal>
+          <!-- Left: today -->
+          <div class="panel">
+            <div class="panel__head">
+              <h3 class="panel__title">Today · fragmented</h3>
+              <span class="badge">Status quo</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>
+                <span><b>Manual administration</b><span>Every result re-entered by hand, more than once.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>
+                <span><b>Disconnected scoring tools</b><span>Scores never reach rankings, clubs or fans.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>
+                <span><b>Inconsistent player data</b><span>A new identity at every venue a player visits.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>
+                <span><b>Club-specific systems</b><span>No shared operating layer between venues.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>
+                <span><b>Limited commercial visibility</b><span>Nothing to sell to partners but estimates.</span></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: with Padeuce -->
+          <div class="panel panel--accent">
+            <div class="panel__head">
+              <h3 class="panel__title">With Padeuce · connected</h3>
+              <span class="badge badge--accent">The opportunity</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>
+                <span><b>Live scoring</b><span>One point, instantly everywhere it matters.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>
+                <span><b>Shared player identity</b><span>One profile, every club, every competition.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>
+                <span><b>Tournament automation</b><span>Draws, courts, results and standings handled.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>
+                <span><b>Unified records &amp; reporting</b><span>Real-time truth for clubs and federations.</span></span>
+              </li>
+              <li class="feature-list__item">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>
+                <span><b>Commercial activation</b><span>Measurable audiences partners can invest in.</span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="pull-statement" data-reveal>
+          Padel deserves a platform as modern as the sport itself.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. THE PLATFORM
+         ==================================================================== -->
+    <section class="section section--alt" id="platform">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">04</span> The platform</p>
+          <h2 class="section-heading">
+            One platform.<br>
+            <span class="text-accent">Every match.</span>
+          </h2>
+          <p class="lede">
+            Built for everyone who touches a match — and designed so that each of
+            them makes the platform more valuable to the others.
+          </p>
+        </div>
+
+        <!-- Audience chips -->
+        <ul class="tab-list platform__tabs" data-reveal>
+          <li><span class="tab" aria-selected="true">Players</span></li>
+          <li><span class="tab">Clubs</span></li>
+          <li><span class="tab">Coaches</span></li>
+          <li><span class="tab">Organisers</span></li>
+          <li><span class="tab">Federations</span></li>
+          <li><span class="tab">Sponsors</span></li>
+          <li><span class="tab">Fans</span></li>
+        </ul>
+
+        <!-- Platform pillars -->
+        <ol class="grid grid--4" data-reveal>
+          <li class="card card--numbered">
+            <span class="card__number">01</span>
+            <h3 class="card__title">Live scoring</h3>
+            <p class="card__text">Score a match in two taps. Every point publishes to rankings, clubs and followers as it happens.</p>
+          </li>
+          <li class="card card--numbered">
+            <span class="card__number">02</span>
+            <h3 class="card__title">Clubs</h3>
+            <p class="card__text">Courts, leagues, members and events run from a single operating layer instead of six tools.</p>
+          </li>
+          <li class="card card--numbered">
+            <span class="card__number">03</span>
+            <h3 class="card__title">Data</h3>
+            <p class="card__text">Ratings, rankings and participation reporting built on one verified record per player.</p>
+          </li>
+          <li class="card card--numbered">
+            <span class="card__number">04</span>
+            <h3 class="card__title">Commercial growth</h3>
+            <p class="card__text">Measurable audiences, sponsorable moments and revenue that flows back into the sport.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. FOR PLAYERS
+         ==================================================================== -->
+    <section class="section" id="players">
+      <div class="container">
+        <div class="split split--content-first" data-reveal>
+
+          <div>
+            <p class="eyebrow"><span class="eyebrow__index">05</span> For players</p>
+            <h2 class="section-heading">
+              Designed around<br>
+              <span class="text-accent">players.</span>
+            </h2>
+            <p class="lede">
+              Your rating, your history, your rivalries — carried with you from the
+              first social match to the podium.
+            </p>
+
+            <ul class="benefit-list">
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-id"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Identity</span>
+                  <p class="benefit-list__text">One verified profile that works at every club and competition.</p>
+                </span>
+              </li>
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-chart"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Ratings</span>
+                  <p class="benefit-list__text">A live rating that updates the moment a match is confirmed.</p>
+                </span>
+              </li>
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-history"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Match history</span>
+                  <p class="benefit-list__text">Every set, partner and opponent, stored permanently.</p>
+                </span>
+              </li>
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-ranking"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Rankings</span>
+                  <p class="benefit-list__text">Club, regional and national tables that stay in sync.</p>
+                </span>
+              </li>
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-star"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Rewards</span>
+                  <p class="benefit-list__text">Court time, gear and entries earned by playing more padel.</p>
+                </span>
+              </li>
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-trophy"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Achievements</span>
+                  <p class="benefit-list__text">Milestones and streaks worth chasing across a season.</p>
+                </span>
+              </li>
+              <li class="benefit-list__item">
+                <span class="benefit-list__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-users"></use></svg></span>
+                <span>
+                  <span class="benefit-list__title">Community</span>
+                  <p class="benefit-list__text">Find partners at your level, wherever you happen to be playing.</p>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Player handset -->
+          <div class="device-wrap">
+            <div class="device-glow" aria-hidden="true"></div>
+
+            <div class="device-phone">
+              <div class="device-phone__screen">
+
+                <div class="device-status" aria-hidden="true">
+                  <span>09:41</span>
+                  <span class="device-status__bars"><i></i><i></i><i></i><i></i></span>
+                </div>
+
+                <div class="device-header">
+                  <span class="device-header__title">My padel</span>
+                  <span class="rating-badge">4.62</span>
+                </div>
+
+                <div class="player-row">
+                  <img class="player-row__avatar" src="assets/images/placeholders/avatar.svg" alt="" width="96" height="96" loading="lazy">
+                  <span>
+                    <span class="player-row__name">Thandi Nkosi</span>
+                    <span class="player-row__meta">Sandton Padel Club · #12 national</span>
+                  </span>
+                </div>
+
+                <p class="match-status">
+                  <span>Last match</span>
+                  <span>Won 2–1</span>
+                </p>
+
+                <div class="score-display">
+                  <div class="score-display__side score-display__side--serving">
+                    <span class="score-display__points">6</span>
+                    <span class="score-display__team">Nkosi / Adams</span>
+                  </div>
+                  <span class="score-display__divider" aria-hidden="true"></span>
+                  <div class="score-display__side">
+                    <span class="score-display__points">4</span>
+                    <span class="score-display__team">Pillay / Roux</span>
+                  </div>
+                </div>
+
+                <div class="progress-bar">
+                  <span class="progress-bar__head">
+                    <span>Season win rate</span>
+                    <span>61%</span>
+                  </span>
+                  <span class="progress-bar__track">
+                    <span class="progress-bar__fill meter-61"></span>
+                  </span>
+                </div>
+
+                <div class="stat-grid">
+                  <div class="stat-tile">
+                    <span class="stat-tile__value">+0.18</span>
+                    <span class="stat-tile__label">Rating</span>
+                  </div>
+                  <div class="stat-tile">
+                    <span class="stat-tile__value">34</span>
+                    <span class="stat-tile__label">Matches</span>
+                  </div>
+                  <div class="stat-tile">
+                    <span class="stat-tile__value">5</span>
+                    <span class="stat-tile__label">Streak</span>
+                  </div>
+                </div>
+
+                <nav class="app-nav" aria-label="App preview">
+                  <span class="app-nav__item">
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-scoreboard"></use></svg>
+                    <span class="visually-hidden">Scores</span>
+                  </span>
+                  <span class="app-nav__item">
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-ranking"></use></svg>
+                    <span class="visually-hidden">Rankings</span>
+                  </span>
+                  <span class="app-nav__fab">
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-play"></use></svg>
+                    <span class="visually-hidden">Start a match</span>
+                  </span>
+                  <span class="app-nav__item">
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-users"></use></svg>
+                    <span class="visually-hidden">Community</span>
+                  </span>
+                  <span class="app-nav__item app-nav__item--active">
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-player"></use></svg>
+                    <span class="visually-hidden">Profile</span>
+                  </span>
+                </nav>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. PLAYER PROFILE — the digital home
+         The left column is a real ARIA tab panel set (see main.js).
+         ==================================================================== -->
+    <section class="section section--alt" id="profile">
+      <div class="container container--wide">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">06</span> Player profile</p>
+          <h2 class="section-heading">
+            Building the <span class="text-accent">digital home</span><br>
+            of padel.
+          </h2>
+          <p class="lede">
+            A single profile that holds a player's rating, results, achievements and
+            network — the record the whole sport can build on.
+          </p>
+        </div>
+
+        <div class="dashboard-frame" data-reveal>
+          <div class="dashboard-header">
+            <span class="dashboard-header__title">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-id"></use></svg>
+              Player profile
+            </span>
+            <div class="dashboard-toolbar" role="tablist" aria-label="Profile sections">
+              <button class="dashboard-toolbar__item" type="button"
+                      role="tab" id="tab-form" aria-controls="panel-form" aria-selected="true">Form</button>
+              <button class="dashboard-toolbar__item" type="button"
+                      role="tab" id="tab-history" aria-controls="panel-history" aria-selected="false" tabindex="-1">History</button>
+              <button class="dashboard-toolbar__item" type="button"
+                      role="tab" id="tab-network" aria-controls="panel-network" aria-selected="false" tabindex="-1">Network</button>
+            </div>
+            <span class="dashboard-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="dashboard-body">
+            <div class="profile-hub">
+
+              <!-- Left column: tab panels -->
+              <div>
+                <div class="dashboard-panel" id="panel-form" role="tabpanel" aria-labelledby="tab-form" tabindex="0">
+                  <div class="dashboard-panel__head">
+                    <h3 class="dashboard-panel__title">Recent form</h3>
+                    <span class="status-chip status-chip--muted">Last 6</span>
+                  </div>
+                  <div class="form-guide mb-md">
+                    <span class="form-guide__pip form-guide__pip--win">W</span>
+                    <span class="form-guide__pip form-guide__pip--win">W</span>
+                    <span class="form-guide__pip">L</span>
+                    <span class="form-guide__pip form-guide__pip--win">W</span>
+                    <span class="form-guide__pip form-guide__pip--win">W</span>
+                    <span class="form-guide__pip form-guide__pip--win">W</span>
+                  </div>
+                  <div class="data-list">
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Sets won</span></span>
+                      <span class="data-list__value">18 / 26</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Points won on serve</span></span>
+                      <span class="data-list__value">64%</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Average match length</span></span>
+                      <span class="data-list__value">71 min</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dashboard-panel" id="panel-history" role="tabpanel" aria-labelledby="tab-history" tabindex="0" hidden>
+                  <div class="dashboard-panel__head">
+                    <h3 class="dashboard-panel__title">Match history</h3>
+                    <span class="status-chip status-chip--muted">Season</span>
+                  </div>
+                  <div class="data-list">
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">1</span><span>vs Pillay / Roux</span></span>
+                      <span class="data-list__value">6–4 4–6 6–3</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">2</span><span>vs Meyer / Sithole</span></span>
+                      <span class="data-list__value">7–5 6–2</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">3</span><span>vs Da Silva / Khan</span></span>
+                      <span class="data-list__value">3–6 4–6</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">4</span><span>vs Jacobs / Naidoo</span></span>
+                      <span class="data-list__value">6–1 6–4</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dashboard-panel" id="panel-network" role="tabpanel" aria-labelledby="tab-network" tabindex="0" hidden>
+                  <div class="dashboard-panel__head">
+                    <h3 class="dashboard-panel__title">Network</h3>
+                    <span class="status-chip status-chip--muted">Connected</span>
+                  </div>
+                  <div class="data-list">
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Regular partners</span></span>
+                      <span class="data-list__value">7</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Clubs played at</span></span>
+                      <span class="data-list__value">5</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Followers</span></span>
+                      <span class="data-list__value">418</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span>Coaches</span></span>
+                      <span class="data-list__value">2</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Centre column: rating dial -->
+              <div class="profile-hub__dial-col profile-dial">
+                <div class="dial meter-72" role="img"
+                     aria-label="Player rating 4.62 out of a possible 7.00">
+                  <span class="dial__inner">
+                    <span class="dial__value">4.62</span>
+                    <span class="dial__label">Padeuce rating</span>
+                  </span>
+                </div>
+                <div class="profile-identity">
+                  <img class="profile-identity__avatar" src="assets/images/placeholders/avatar.svg" alt="" width="96" height="96" loading="lazy">
+                  <span>
+                    <span class="profile-identity__name">Thandi Nkosi</span>
+                    <span class="profile-identity__meta">ZA · #12 national</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Right column: standings + achievements -->
+              <div class="stack">
+                <div class="dashboard-panel">
+                  <div class="dashboard-panel__head">
+                    <h3 class="dashboard-panel__title">Standings</h3>
+                    <span class="status-chip"><span class="status-dot"></span>Live</span>
+                  </div>
+                  <div class="data-list">
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">1</span><span>M. Ferreira</span></span>
+                      <span class="data-list__value">5.41</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">2</span><span>L. Duarte</span></span>
+                      <span class="data-list__value">5.12</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">3</span><span>K. Botha</span></span>
+                      <span class="data-list__value">4.88</span>
+                    </div>
+                    <div class="data-list__row">
+                      <span class="data-list__label"><span class="rank-index">12</span><span>T. Nkosi</span></span>
+                      <span class="data-list__value">4.62</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dashboard-panel">
+                  <div class="dashboard-panel__head">
+                    <h3 class="dashboard-panel__title">Achievements</h3>
+                    <span class="status-chip status-chip--muted">6 / 8</span>
+                  </div>
+                  <ul class="medal-grid">
+                    <li class="medal medal--earned"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-trophy"></use></svg><span class="visually-hidden">Tournament winner — earned</span></li>
+                    <li class="medal medal--earned"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-bolt"></use></svg><span class="visually-hidden">Win streak — earned</span></li>
+                    <li class="medal medal--earned"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-star"></use></svg><span class="visually-hidden">Club champion — earned</span></li>
+                    <li class="medal medal--earned"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-court"></use></svg><span class="visually-hidden">Five venues — earned</span></li>
+                    <li class="medal medal--earned"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-users"></use></svg><span class="visually-hidden">Community builder — earned</span></li>
+                    <li class="medal medal--earned"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-chart"></use></svg><span class="visually-hidden">Rating milestone — earned</span></li>
+                    <li class="medal"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-globe"></use></svg><span class="visually-hidden">International debut — locked</span></li>
+                    <li class="medal"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-federation"></use></svg><span class="visually-hidden">National squad — locked</span></li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. TOURNAMENTS
+         ==================================================================== -->
+    <section class="section" id="tournaments">
+      <div class="container container--wide">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">07</span> Tournament intelligence</p>
+          <h2 class="section-heading">
+            Tournament management.<br>
+            <span class="text-accent">Automated.</span>
+          </h2>
+          <p class="lede">
+            Entries, seeding, draws, court allocation, scoring and standings — one
+            workflow from the first registration to the final handshake.
+          </p>
+        </div>
+
+        <div class="dashboard-frame tournament-dashboard" data-reveal>
+          <div class="dashboard-header">
+            <span class="dashboard-header__title">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-tournament"></use></svg>
+              Cape Town Open · Men's A
+            </span>
+            <div class="dashboard-toolbar">
+              <span class="dashboard-toolbar__item">Entries</span>
+              <span class="dashboard-toolbar__item dashboard-toolbar__item--active">Draw</span>
+              <span class="dashboard-toolbar__item">Courts</span>
+              <span class="dashboard-toolbar__item">14–16 Mar</span>
+            </div>
+            <span class="dashboard-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="dashboard-body scroll-x">
+            <div class="dashboard-grid">
+
+              <!-- Panel: participants -->
+              <div class="dashboard-panel">
+                <div class="dashboard-panel__head">
+                  <h3 class="dashboard-panel__title">Participants</h3>
+                  <span class="status-chip status-chip--muted">48 pairs</span>
+                </div>
+                <div class="data-list">
+                  <div class="data-list__row">
+                    <span class="data-list__label"><span class="rank-index">1</span><span>Ferreira / Duarte</span></span>
+                    <span class="data-list__value">5.41</span>
+                  </div>
+                  <div class="data-list__row">
+                    <span class="data-list__label"><span class="rank-index">2</span><span>Naidoo / Botha</span></span>
+                    <span class="data-list__value">5.02</span>
+                  </div>
+                  <div class="data-list__row">
+                    <span class="data-list__label"><span class="rank-index">3</span><span>Meyer / Sithole</span></span>
+                    <span class="data-list__value">4.87</span>
+                  </div>
+                  <div class="data-list__row">
+                    <span class="data-list__label"><span class="rank-index">4</span><span>Da Silva / Khan</span></span>
+                    <span class="data-list__value">4.74</span>
+                  </div>
+                  <div class="data-list__row">
+                    <span class="data-list__label"><span class="rank-index">5</span><span>Jacobs / Adams</span></span>
+                    <span class="data-list__value">4.55</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel: draw -->
+              <div class="dashboard-panel">
+                <div class="dashboard-panel__head">
+                  <h3 class="dashboard-panel__title">Draw · quarter-finals</h3>
+                  <span class="status-chip"><span class="status-dot"></span>2 live</span>
+                </div>
+                <div class="bracket">
+                  <div class="bracket__round">
+                    <div class="bracket__match bracket__match--live">
+                      <span class="bracket__seed bracket__seed--winner"><span>Ferreira / Duarte</span><span>5</span></span>
+                      <span class="bracket__seed"><span>Naidoo / Botha</span><span>4</span></span>
+                    </div>
+                    <div class="bracket__match">
+                      <span class="bracket__seed bracket__seed--winner"><span>Meyer / Sithole</span><span>2</span></span>
+                      <span class="bracket__seed"><span>Khan / Adams</span><span>0</span></span>
+                    </div>
+                    <div class="bracket__match bracket__match--live">
+                      <span class="bracket__seed"><span>Jacobs / Roux</span><span>1</span></span>
+                      <span class="bracket__seed bracket__seed--winner"><span>Da Silva / Pillay</span><span>1</span></span>
+                    </div>
+                    <div class="bracket__match">
+                      <span class="bracket__seed bracket__seed--winner"><span>Nkosi / Adams</span><span>2</span></span>
+                      <span class="bracket__seed"><span>Smit / Louw</span><span>1</span></span>
+                    </div>
+                  </div>
+                  <div class="bracket__round">
+                    <div class="bracket__match">
+                      <span class="bracket__seed"><span>Winner QF1</span><span>—</span></span>
+                      <span class="bracket__seed"><span>Winner QF2</span><span>—</span></span>
+                    </div>
+                    <div class="bracket__match">
+                      <span class="bracket__seed"><span>Winner QF3</span><span>—</span></span>
+                      <span class="bracket__seed"><span>Winner QF4</span><span>—</span></span>
+                    </div>
+                  </div>
+                  <div class="bracket__round">
+                    <div class="bracket__match">
+                      <span class="bracket__seed"><span>Final</span><span>18:30</span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel: courts + progress -->
+              <div class="dashboard-panel">
+                <div class="dashboard-panel__head">
+                  <h3 class="dashboard-panel__title">Courts &amp; progress</h3>
+                  <span class="status-chip status-chip--muted">On time</span>
+                </div>
+                <div class="stack mb-md">
+                  <div class="progress-bar">
+                    <span class="progress-bar__head"><span>Matches completed</span><span>36 / 48</span></span>
+                    <span class="progress-bar__track"><span class="progress-bar__fill meter-75"></span></span>
+                  </div>
+                  <div class="progress-bar">
+                    <span class="progress-bar__head"><span>Court utilisation</span><span>92%</span></span>
+                    <span class="progress-bar__track"><span class="progress-bar__fill meter-92"></span></span>
+                  </div>
+                  <div class="progress-bar">
+                    <span class="progress-bar__head"><span>Results confirmed</span><span>100%</span></span>
+                    <span class="progress-bar__track"><span class="progress-bar__fill meter-100"></span></span>
+                  </div>
+                </div>
+                <div class="data-list">
+                  <div class="data-list__row">
+                    <span class="data-list__label"><svg class="icon icon--sm" aria-hidden="true"><use href="assets/icons/icons.svg#icon-court"></use></svg><span>Court 1 · QF2</span></span>
+                    <span class="data-list__value">6–3 4–2</span>
+                  </div>
+                  <div class="data-list__row">
+                    <span class="data-list__label"><svg class="icon icon--sm" aria-hidden="true"><use href="assets/icons/icons.svg#icon-court"></use></svg><span>Court 3 · QF1</span></span>
+                    <span class="data-list__value">6–4 3–6</span>
+                  </div>
+                  <div class="data-list__row">
+                    <span class="data-list__label"><svg class="icon icon--sm" aria-hidden="true"><use href="assets/icons/icons.svg#icon-court"></use></svg><span>Court 5 · QF3</span></span>
+                    <span class="data-list__value">7–5 2–1</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Automated workflow summary -->
+          <div class="summary-strip">
+            <div class="summary-strip__item">
+              <span class="summary-strip__label">Create</span>
+              <p class="summary-strip__text">Formats, categories and entry rules in minutes.</p>
+            </div>
+            <div class="summary-strip__item">
+              <span class="summary-strip__label">Automate</span>
+              <p class="summary-strip__text">Seeding and draws generated from live ratings.</p>
+            </div>
+            <div class="summary-strip__item">
+              <span class="summary-strip__label">Allocate</span>
+              <p class="summary-strip__text">Courts and schedules balanced automatically.</p>
+            </div>
+            <div class="summary-strip__item">
+              <span class="summary-strip__label">Report</span>
+              <p class="summary-strip__text">Live standings published as points are scored.</p>
+            </div>
+            <div class="summary-strip__item">
+              <span class="summary-strip__label">Deliver</span>
+              <p class="summary-strip__text">Results pushed to rankings the moment play ends.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. LIVE EXPERIENCE
+         ==================================================================== -->
+    <section class="section section--alt" id="live">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">08</span> Live experience</p>
+          <h2 class="section-heading">
+            Everyone sees the<br>
+            same match. <span class="text-accent">In real time.</span>
+          </h2>
+          <p class="lede">
+            One point, scored once, delivered to every stakeholder in the format
+            each of them needs — no re-entry, no reconciliation, no delay.
+          </p>
+        </div>
+
+        <ul class="grid grid--3" data-reveal>
+          <li class="card">
+            <span class="card__label">Player</span>
+            <h3 class="card__title">Court-side score</h3>
+            <p class="card__text">Score from the phone in your pocket and watch your rating move as the match unfolds.</p>
+          </li>
+          <li class="card">
+            <span class="card__label">Club</span>
+            <h3 class="card__title">Next match</h3>
+            <p class="card__text">Courts, queues and running order update the second a result is confirmed.</p>
+          </li>
+          <li class="card">
+            <span class="card__label">Tournament</span>
+            <h3 class="card__title">Live standings</h3>
+            <p class="card__text">Draws advance automatically and the schedule reflows without an organiser lifting a pen.</p>
+          </li>
+          <li class="card">
+            <span class="card__label">Coach</span>
+            <h3 class="card__title">Notifications</h3>
+            <p class="card__text">Follow every player in your squad across venues from a single feed.</p>
+          </li>
+          <li class="card">
+            <span class="card__label">Federation</span>
+            <h3 class="card__title">Results</h3>
+            <p class="card__text">Verified national results arrive continuously instead of weeks after an event.</p>
+          </li>
+          <li class="card">
+            <span class="card__label">Sponsor</span>
+            <h3 class="card__title">Sync</h3>
+            <p class="card__text">Real audience numbers per match, per court and per moment worth activating against.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. THE OPERATING SYSTEM — capability matrix
+         Add a capability by copying one .matrix__cell block.
+         ==================================================================== -->
+    <section class="section" id="ecosystem">
+      <div class="container container--wide">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">09</span> The operating system</p>
+          <h2 class="section-heading">
+            From scorekeeper to<br>
+            <span class="text-accent">padel operating system.</span>
+          </h2>
+          <p class="lede">
+            Padeuce started with the scoreboard. It now runs the layer underneath
+            everything else the sport does.
+          </p>
+        </div>
+
+        <div class="matrix" data-reveal>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-scoreboard"></use></svg>
+            <h3 class="matrix__title">Match scoring</h3>
+            <p class="matrix__text">Live, offline-tolerant scoring for any format.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-id"></use></svg>
+            <h3 class="matrix__title">Player profiles</h3>
+            <p class="matrix__text">One verified identity across the whole sport.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-chart"></use></svg>
+            <h3 class="matrix__title">Ratings</h3>
+            <p class="matrix__text">A transparent rating engine built for padel.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-ranking"></use></svg>
+            <h3 class="matrix__title">Rankings</h3>
+            <p class="matrix__text">Club, regional and national tables in sync.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-tournament"></use></svg>
+            <h3 class="matrix__title">Tournament engine</h3>
+            <p class="matrix__text">Draws, courts and schedules, automated.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-club"></use></svg>
+            <h3 class="matrix__title">Club operations</h3>
+            <p class="matrix__text">Courts, leagues, members and events in one place.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-calendar"></use></svg>
+            <h3 class="matrix__title">Competition management</h3>
+            <p class="matrix__text">Seasons, ladders and leagues that run themselves.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-bolt"></use></svg>
+            <h3 class="matrix__title">Data insights</h3>
+            <p class="matrix__text">Participation and performance reporting in real time.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-sponsor"></use></svg>
+            <h3 class="matrix__title">Commercial activation</h3>
+            <p class="matrix__text">Sponsorable moments with measurable reach.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-card"></use></svg>
+            <h3 class="matrix__title">Membership</h3>
+            <p class="matrix__text">Subscriptions, access and benefits management.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-plug"></use></svg>
+            <h3 class="matrix__title">Integrations</h3>
+            <p class="matrix__text">Open APIs for booking, payments and broadcast.</p>
+          </div>
+          <div class="matrix__cell">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-federation"></use></svg>
+            <h3 class="matrix__title">Federation tools</h3>
+            <p class="matrix__text">Sanctioning, licensing and national pathways.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. NETWORK EFFECT
+         ==================================================================== -->
+    <section class="section section--alt" id="network">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">10</span> Network effect</p>
+          <h2 class="section-heading">
+            Every match markets<br>
+            <span class="text-accent">the next match.</span>
+          </h2>
+          <p class="lede">
+            Each scored point creates a result, a ranking move, a notification and a
+            reason for someone else to book a court. The platform compounds.
+          </p>
+        </div>
+
+        <div class="flow" data-reveal>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-player"></use></svg>Players</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-club"></use></svg>Clubs</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-coach"></use></svg>Coaches</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-tournament"></use></svg>Tournaments</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-sponsor"></use></svg>Sponsors</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-users"></use></svg>Fans</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-federation"></use></svg>Federations</span>
+          <span class="flow__link" aria-hidden="true"><svg class="icon"><use href="assets/icons/icons.svg#icon-sync"></use></svg></span>
+          <span class="flow__node"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-play"></use></svg>Play again</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         12. WHY PADEUCE — comparison table
+         ==================================================================== -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">11</span> Why Padeuce</p>
+          <h2 class="section-heading">
+            Purpose-built for<br>
+            <span class="text-accent">padel.</span>
+          </h2>
+          <p class="lede">
+            Generic sports software treats padel as an afterthought. Every decision
+            here was made for a four-player court with a glass wall.
+          </p>
+        </div>
+
+        <div class="table-wrap scroll-x" data-reveal>
+          <table class="table">
+            <caption>Generic sports tools compared with Padeuce</caption>
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col">Generic sports tools</th>
+                <th scope="col">Padeuce</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Live scoring</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Manual entry</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Real time</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Player identity</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Per venue</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Portable profile</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Club operations</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Bolted on</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Native</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Tournament tools</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Tennis formats</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Padel formats</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Ratings and rankings</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Singles logic</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Pairs aware</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Commercial activation</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Not supported</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Built in</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Federation integration</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Ad hoc exports</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Direct feed</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Real-time data</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Batch reports</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Continuous</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Shared ecosystem</th>
+                <td><span class="cell-state cell-state--no"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-minus"></use></svg>Closed</span></td>
+                <td><span class="cell-state cell-state--yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-check"></use></svg>Open API</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         13. COMMERCIAL MODEL
+         Add a stream by copying one <li class="card card--revenue"> block.
+         ==================================================================== -->
+    <section class="section section--alt" id="commercial">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">12</span> Commercial model</p>
+          <h2 class="section-heading">
+            Multiple revenue streams.<br>
+            <span class="text-accent">One connected platform.</span>
+          </h2>
+          <p class="lede">
+            Value is created at every layer of the network — and each stream makes
+            the next one easier to sell.
+          </p>
+        </div>
+
+        <ol class="grid grid--3" data-reveal>
+          <li class="card card--numbered card--revenue">
+            <span class="card__topline">
+              <span class="card__number">01</span>
+              <span class="badge badge--accent">Recurring</span>
+            </span>
+            <h3 class="card__title">Club subscriptions</h3>
+            <p class="card__text">Per-venue licensing for courts, leagues, membership and operations.</p>
+          </li>
+          <li class="card card--numbered card--revenue">
+            <span class="card__topline">
+              <span class="card__number">02</span>
+              <span class="badge">Per event</span>
+            </span>
+            <h3 class="card__title">Tournament services</h3>
+            <p class="card__text">Entry processing, draw automation and live publishing for organisers.</p>
+          </li>
+          <li class="card card--numbered card--revenue">
+            <span class="card__topline">
+              <span class="card__number">03</span>
+              <span class="badge badge--accent">High margin</span>
+            </span>
+            <h3 class="card__title">Sponsorship activation</h3>
+            <p class="card__text">Branded competitions and moments with verified reach and reporting.</p>
+          </li>
+          <li class="card card--numbered card--revenue">
+            <span class="card__topline">
+              <span class="card__number">04</span>
+              <span class="badge">Consumer</span>
+            </span>
+            <h3 class="card__title">Premium player services</h3>
+            <p class="card__text">Advanced analysis, coaching insight and priority competition access.</p>
+          </li>
+          <li class="card card--numbered card--revenue">
+            <span class="card__topline">
+              <span class="card__number">05</span>
+              <span class="badge">Scales</span>
+            </span>
+            <h3 class="card__title">Advertising and media</h3>
+            <p class="card__text">Live match surfaces and highlight distribution across the network.</p>
+          </li>
+          <li class="card card--numbered card--revenue">
+            <span class="card__topline">
+              <span class="card__number">06</span>
+              <span class="badge badge--accent">Platform</span>
+            </span>
+            <h3 class="card__title">Data and integrations</h3>
+            <p class="card__text">Licensed feeds and open APIs for federations, booking and broadcast partners.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         14. BUILT TO SCALE
+         ==================================================================== -->
+    <section class="section" id="scale">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__index">13</span> Built to scale</p>
+          <h2 class="section-heading">
+            Built in South Africa.<br>
+            <span class="text-accent">Designed for the world.</span>
+          </h2>
+          <p class="lede">
+            Proven in one of padel's fastest-growing markets, architected for every
+            other one.
+          </p>
+        </div>
+
+        <ol class="principles" data-reveal>
+          <li class="principle">
+            <span class="principle__number">01</span>
+            <h3 class="principle__title">Padel-first</h3>
+            <p class="principle__text">Every format, rule and rating built for this sport, not adapted from another.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__number">02</span>
+            <h3 class="principle__title">Modular</h3>
+            <p class="principle__text">Start with scoring, add clubs, tournaments and commercial when you need them.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__number">03</span>
+            <h3 class="principle__title">Flexible</h3>
+            <p class="principle__text">Configurable for a single venue or an entire national federation.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__number">04</span>
+            <h3 class="principle__title">Market-ready</h3>
+            <p class="principle__text">Localisation, currencies and competition structures handled out of the box.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__number">05</span>
+            <h3 class="principle__title">Globally scalable</h3>
+            <p class="principle__text">Cloud-native infrastructure that grows with the sport, court by court.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         15. FINAL CALL TO ACTION
+         ==================================================================== -->
+    <section class="section cta" id="contact">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <div class="cta__rings" aria-hidden="true">
+        <svg viewBox="0 0 800 400" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="400" cy="200" r="90" opacity=".5"/>
+          <circle cx="400" cy="200" r="150" opacity=".35"/>
+          <circle cx="400" cy="200" r="215" opacity=".22"/>
+          <circle cx="400" cy="200" r="285" opacity=".12"/>
+          <path d="M60 200h680M400 20v360" opacity=".18"/>
+          <rect x="150" y="60" width="500" height="280" opacity=".14"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <p class="eyebrow eyebrow--accent" data-reveal><span class="eyebrow__index">14</span> The future of padel</p>
+        <h2 class="cta__title" data-reveal>
+          Help build the<br>
+          <span class="text-accent">future of padel.</span>
+        </h2>
+        <p class="cta__lede" data-reveal>
+          We are working with clubs, investors, organisers, federations, sponsors,
+          players and partners to build the operating system this sport has been
+          missing. There is room for you in it.
+        </p>
+
+        <ul class="cta__audience" data-reveal>
+          <li class="badge">Clubs</li>
+          <li class="badge">Players</li>
+          <li class="badge">Investors</li>
+          <li class="badge">Federations</li>
+          <li class="badge">Sponsors</li>
+          <li class="badge">Organisers</li>
+          <li class="badge">Coaches</li>
+        </ul>
+
+        <div class="cta__actions" data-reveal>
+          <a class="btn btn--primary" href="mailto:hello@padeuce.com?subject=Early%20access">
+            Request early access
+            <svg class="icon icon--sm" aria-hidden="true"><use href="assets/icons/icons.svg#icon-arrow-right"></use></svg>
+          </a>
+          <a class="btn btn--secondary" href="mailto:hello@padeuce.com?subject=Talk%20to%20the%20team">
+            Talk to the team
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container container--wide">
+
+      <div class="site-footer__top">
+        <div>
+          <a class="logo" href="#home">
+            <img class="logo__mark" src="assets/images/logos/padeuce-mark.svg" alt="" width="32" height="32" loading="lazy">
+            <span class="logo__word">Padeuce</span>
+          </a>
+          <p class="site-footer__blurb">
+            The digital operating system for padel. Scoring, players, clubs,
+            tournaments and commercial growth on one connected platform.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Product">
+          <h2 class="footer-nav__title">Product</h2>
+          <ul class="footer-nav__list">
+            <li><a href="#platform">Platform</a></li>
+            <li><a href="#players">For players</a></li>
+            <li><a href="#tournaments">Tournaments</a></li>
+            <li><a href="#ecosystem">Operating system</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Company">
+          <h2 class="footer-nav__title">Company</h2>
+          <ul class="footer-nav__list">
+            <li><a href="#problem">About</a></li>
+            <li><a href="#commercial">Commercial</a></li>
+            <li><a href="#scale">Built to scale</a></li>
+            <li><a href="#contact">Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Contact and legal">
+          <h2 class="footer-nav__title">Contact</h2>
+          <ul class="footer-nav__list">
+            <li><a href="mailto:hello@padeuce.com">hello@padeuce.com</a></li>
+            <li><a href="#contact">Partner with us</a></li>
+            <li><a href="#contact">Privacy</a></li>
+            <li><a href="#contact">Terms</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> Padeuce. Built in South Africa.</p>
+
+        <ul class="social-links">
+          <li>
+            <a href="#contact">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-globe"></use></svg>
+              <span class="visually-hidden">Padeuce website</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-users"></use></svg>
+              <span class="visually-hidden">Padeuce community</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/icons.svg#icon-sponsor"></use></svg>
+              <span class="visually-hidden">Padeuce for partners</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

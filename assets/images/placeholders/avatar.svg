@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Player avatar placeholder">
+  <title>Player avatar placeholder</title>
+  <defs>
+    <linearGradient id="av" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12331c"/>
+      <stop offset="100%" stop-color="#081209"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="48" fill="url(#av)"/>
+  <circle cx="48" cy="38" r="15" fill="none" stroke="#dfff00" stroke-width="3" opacity=".85"/>
+  <path d="M20 84a28 28 0 0 1 56 0" fill="none" stroke="#dfff00" stroke-width="3" opacity=".85"/>
+</svg>
